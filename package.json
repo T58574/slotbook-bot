@@ -1,0 +1,24 @@
+{
+  "name": "zapisana",
+  "version": "2.0.0",
+  "description": "Записана — Telegram бот для мастеров красоты",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "date-fns": "^3.3.0",
+    "dotenv": "^17.2.3",
+    "grammy": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
